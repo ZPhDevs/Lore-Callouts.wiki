@@ -68,6 +68,8 @@ The player can end the callout in termination status at any given time by pressi
 
 Summary
 
+[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
+
 Investigation 
 
 
