@@ -19,6 +19,14 @@ It then displays a summary for what the player achieved up until termination.
 
 ***
 
+### ![lc#5](https://user-images.githubusercontent.com/88987864/211151083-f658c4cb-dfa8-4408-832d-cdd43959eaa2.png)
+
+### Description
+The search subsystem is a feature which tasks the user with locating a callout suspect. The minimap will display a search cone and flash a blip at the last known location.
+
+
+***
+
 
 
 
