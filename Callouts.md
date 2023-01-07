@@ -53,6 +53,11 @@ b) killed the burglar
 
 c) collected all items, statements and the callout timeout timer has reached zero
 
+### Optional objectives
+a) collect witness statements
+
+b) collect evidence items
+
 ### Termination
 The player can end the callout in termination status at any given time by pressing
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
@@ -77,7 +82,7 @@ The player can end the callout in termination status at any given time by pressi
 This callout has no requirements.
 
 ### Description
-The convoy callout spawns near police stations in San Andreas. The user is tasked with providing escort to Bolingbroke Penitentiary in Baine County.
+The convoy callout spawns near police stations in San Andreas. The user is tasked with providing escort to Bolingbroke Penitentiary in Blaine County.
 The callout features a police van, a police officer, a convict and chase vehicle with a shooter. If the police oficer dies, the user must take control of the van. 
 
 ### Conclusion
@@ -87,6 +92,41 @@ a) successfully escorted the transport to Bolingbroke Penitentiary
 
 b) successfully delivered the convict to Bolingbroke Penitentiary
 
+### Optional objectives
+a) kill or apprehend the shooter
+
+### Termination
+The player can end the callout in termination status at any given time by pressing
+![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
+ on their keyboard.
+
+### Callout subsystems
+
+[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
+
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+
+***
+
+![lc#9](https://user-images.githubusercontent.com/88987864/211166663-ba07a1c9-0487-4c19-8f8a-bc6adea6a073.png)
+
+### Requirements
+This callout has no requirements.
+
+### Description
+The suspicious vehicle callout spawns on locations used by Special Cargo missions in GTA Online and is the police equivalent. The user is tasked with locating the suspicious vehicle and seize any goods inside. The scene is prepared with the suspicious vehicle, an item, a protagonist and two gang members with a vehicle each. The protagonist will eventually arrive and the user can decide if they want to arrest them straight away or follow the van to the warehouse.
+
+### Conclusion
+The callout ends in conclusion status if the player has;
+
+a) apprehended the protagonist
+
+b) killed the protagonist
+
+### Optional objectives
+a) kill or apprehend gang members
+
+b) seize and collect vehicle goods
 
 ### Termination
 The player can end the callout in termination status at any given time by pressing
