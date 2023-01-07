@@ -2,11 +2,16 @@
 
 ## ![lc#1](https://user-images.githubusercontent.com/88987864/211147960-6ba6edc2-3ffd-4741-966f-35be1207cf35.png)
 
+### Requirements
+This callout requires the time to be between 08:00 and 15:00 in the game.
+
+### Description
 The bank robbery callout spawns around San Andreas at Fleeca Bank offices. The user is tasked with driving there before the timer expires. The scene has been prepared with AI cops and two bank robbers. One of them is inside the bank and the other one sits in the escape vehicle right outside.
 
 If the timer expires before the user arrives a pursuit will be initiated by law enforcement on scene.
 However, should the player get there in time then the timer will become hidden and AI will standby. The hidden timer keeps counting down and when it reaches zero it will trigger the alarm bell and the bank robber will either attempt to open fire on law enforcement, civillians or try to enter the escape vehicle. A pursuit is automatically initiated and from there on there are no scripted outcomes.
 
+### Conclusion
 The callout ends in conclusion status if the player has;
 
 a) arrested both bank robbers
@@ -14,6 +19,7 @@ a) arrested both bank robbers
 b) killed both bank robbers
 
 
+### Termination
 The player can end the callout in termination status at any given time by pressing on
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
  their keyboard.
@@ -24,8 +30,38 @@ Timer ![time-remaining](https://user-images.githubusercontent.com/88987864/21114
 Termination ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 
 
+***
+
+![lc#2](https://user-images.githubusercontent.com/88987864/211149647-0fcba8cc-c3a7-4260-b3e0-7573399dcdae.png)
+
+### Requirements
+This callout has no requirements.
+
+### Description
+The burglary callout spawns on multiple properties in San Andreas. The user is tasked with driving there before the timer expires. The scene has been prepared with a burglar, a duffelbag and evidence items. If the timer expires before the user arrives on location the search subsystem will be triggered and the user must attempt to locate witnesses and items rather quickly, because the suspect has now been told by the script to run away.
+
+Should the player make it to the location before the timer expires then the suspect most likely will remain on the property. The user can still collect witness statements and items.
+
+### Conclusion
+The callout ends in conclusion status if the player has;
+
+a) arrested the burglar
+
+b) killed the burglar
+
+c) collected all items, statements and the callout timeout timer has reached zero
+
+### Termination
+The player can end the callout in termination status at any given time by pressing on
+![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
+ their keyboard.
+
 
 ***
+
+
+
+
 
 
 
