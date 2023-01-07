@@ -20,9 +20,9 @@ b) killed both bank robbers
 
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing on
+The player can end the callout in termination status at any given time by pressing
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
- their keyboard.
+on their keyboard.
 
 ### Callout subsystems
 [Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
@@ -56,9 +56,9 @@ b) killed the burglar
 c) collected all items, statements and the callout timeout timer has reached zero
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing on
+The player can end the callout in termination status at any given time by pressing
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
- their keyboard.
+ on their keyboard.
 
 ### Callout subsystems
 [Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
