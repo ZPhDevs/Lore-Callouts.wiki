@@ -11,6 +11,8 @@ The callout ends in conclusion if the player has either
 a) arrested both bank robbers
 b) killed both bank robbers
 
-The player can end the callout at any given time by pressing DEL on their keyboard.
+The player can end the callout at any given time by pressing on
+![instruct-delete](https://user-images.githubusercontent.com/88987864/211148824-62baf955-3f31-4188-bc2f-ec846f39b1d8.png)
+ their keyboard.
 
 
