@@ -39,7 +39,7 @@ The summary subsystem is the callout summary displayed after each callout ends w
 
 
 ### Description
-The investigation subsystem is featured in selected callouts where the user is tasked with finding items and witnesses for detectives. Items and witnesses will remain within the zone marked on the users minimap. Any outstanding suspect featured in an investigative callout will persist and can be called by the plugin later on. This is tied together with the Warrant callout where the user is given a chance to apprehend said suspect.
+The investigation subsystem is featured in selected callouts where the user is tasked with finding items and witnesses for detectives. Items and witnesses are found within the zone marked on the users minimap. Any outstanding suspect featured in an investigative callout will persist and can be called by the plugin later on. This is tied together with the Warrant callout where the user is given a chance to apprehend said suspect.
 
 
 ***
