@@ -25,6 +25,15 @@ The search subsystem is a feature which tasks the user with locating a callout s
 
 ***
 
+### ![lc#6](https://user-images.githubusercontent.com/88987864/211151370-fb5e0b8d-7315-4559-96e8-e8c362bc1e00.png)
+
+
+### Description
+The summary subsystem is the callout summary displayed after each callout ends which gives the user feedback on what they achieved and what what they can improve upon if they missed anything.
+
+
+***
+
 
 
 
