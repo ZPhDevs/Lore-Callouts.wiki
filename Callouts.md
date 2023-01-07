@@ -60,9 +60,6 @@ The player can end the callout in termination status at any given time by pressi
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
  their keyboard.
 
-
-***
-
 ### Callout subsystems
 [Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
 
@@ -73,6 +70,10 @@ The player can end the callout in termination status at any given time by pressi
 [Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
 
 Investigation 
+
+
+***
+
 
 
 
