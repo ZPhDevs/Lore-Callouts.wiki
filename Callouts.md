@@ -18,7 +18,6 @@ a) arrested both bank robbers
 
 b) killed both bank robbers
 
-
 ### Termination
 The player can end the callout in termination status at any given time by pressing
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
@@ -32,7 +31,6 @@ on their keyboard.
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
-
 
 ***
 
@@ -71,6 +69,35 @@ The player can end the callout in termination status at any given time by pressi
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
 
+***
+
+![lc#8](https://user-images.githubusercontent.com/88987864/211166190-cb047275-23ba-4680-afad-f080957ff255.png)
+
+### Requirements
+This callout has no requirements.
+
+### Description
+The convoy callout spawns near police stations in San Andreas. The user is tasked with providing escort to Bolingbroke Penitentiary in Baine County.
+The callout features a police van, a police officer, a convict and chase vehicle with a shooter. If the police oficer dies, the user must take control of the van. 
+
+### Conclusion
+The callout ends in conclusion status if the player has;
+
+a) successfully escorted the transport to Bolingbroke Penitentiary
+
+b) successfully delivered the convict to Bolingbroke Penitentiary
+
+
+### Termination
+The player can end the callout in termination status at any given time by pressing
+![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
+ on their keyboard.
+
+### Callout subsystems
+
+[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
+
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 ***
 
