@@ -25,9 +25,9 @@ The player can end the callout in termination status at any given time by pressi
  their keyboard.
 
 ### Callout subsystems
-Timer
+[Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
 
-Termination
+[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
 
 Summary
 
@@ -62,9 +62,9 @@ The player can end the callout in termination status at any given time by pressi
 ***
 
 ### Callout subsystems
-Timer
+[Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
 
-Termination
+[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
 
 Summary
 
