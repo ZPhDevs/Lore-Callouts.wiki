@@ -29,7 +29,9 @@ The player can end the callout in termination status at any given time by pressi
 
 [Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
 
-Summary
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+
+[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
 
 
 ***
@@ -66,7 +68,7 @@ The player can end the callout in termination status at any given time by pressi
 
 [Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
 
-Summary
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
 
