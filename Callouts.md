@@ -15,7 +15,17 @@ b) killed both bank robbers
 
 
 The player can end the callout in termination status at any given time by pressing on
-![instruct-delete](https://user-images.githubusercontent.com/88987864/211148824-62baf955-3f31-4188-bc2f-ec846f39b1d8.png)
+![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
  their keyboard.
+
+### Callout subsystems
+Timer ![time-remaining](https://user-images.githubusercontent.com/88987864/211149140-9e12f722-8fca-4c9c-95f2-38117384ee5a.png)
+
+Termination ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
+
+
+
+***
+
 
 
