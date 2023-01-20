@@ -257,7 +257,7 @@ on their keyboard.
 
 
 ### Requirements
-This callout has no requirements
+This callout has no requirements.
 
 ### Description
 The motor vehicle accident callout spawns on random street locations in San Andreas. The user is prompted to deal with the situation by identifying witnesses and the involved. The scene is prepared with two vehicles and two drivers. There is a chance one vehicle have left the scene as well. Damage on vehicles can range from cracked windows and deformation to fires and explosions. Paramedics are dispatched as well and will check on all involved people on arrival.
@@ -285,6 +285,43 @@ on their keyboard.
 [Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
+
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+
+***
+
+## ![lc#15](https://user-images.githubusercontent.com/88987864/213728220-52408091-24e3-474f-9cdb-c125aeee4ee5.png)
+
+
+### Requirements
+This callout has no requirements.
+
+### Description
+The mugging callout spawns on sidewalks and plazas in San Andreas. The user is tasked with going to the location against a timer. The scene is prepared with a suspect holding a victim at gunpoint. If the timer expires before the user arrives, a search will be triggered through the search subsystem. Should the user make it to the scene within the time limit, the user is prompted to report the crime and intervene.
+
+### Conclusion
+The callout ends in conclusion status if the player has;
+
+a) arrested the suspect
+
+b) killed the suspect
+
+c) spent too much time looking for a fleeing suspect
+
+### Termination
+The player can end the callout in termination status at any given time by pressing
+![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
+on their keyboard.
+
+### Callout subsystems
+
+[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
+
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+
+[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
+
+[Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
 
 [Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
 
