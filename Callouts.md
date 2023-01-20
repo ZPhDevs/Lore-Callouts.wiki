@@ -6,10 +6,10 @@
 This callout requires the time to be between 08:00 and 15:00 in the game.
 
 ### Description
-The bank robbery callout spawns around San Andreas at Fleeca Bank offices. The user is tasked with driving there before the timer expires. The scene has been prepared with AI cops and two bank robbers. One of them is inside the bank and the other one sits in the escape vehicle right outside.
+The bank robbery callout spawns around San Andreas at Fleeca Bank offices. The user is tasked with driving there before the timer expires. The scene has been prepared with cops and two bank robbers. One of them is inside the bank and the other one sits in the escape vehicle right outside.
 
 If the timer expires before the user arrives a pursuit will be initiated by law enforcement on scene.
-However, should the player get there in time then the timer will become hidden and AI will standby. The hidden timer keeps counting down and when it reaches zero it will trigger the alarm bell and the bank robber will either attempt to open fire on law enforcement, civillians or try to enter the escape vehicle. A pursuit is automatically initiated and from there on there are no scripted outcomes.
+However, should the player get there in time the timer gets disabled and the alarm will trigger within a few seconds. The main bank robber tries to escape the bank to the getaway vehicle. The user is prompted to report the crime and if so a pursuit will be triggered with both bank robbers. From there on, there are no scripted outcomes.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
