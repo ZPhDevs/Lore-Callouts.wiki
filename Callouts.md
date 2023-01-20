@@ -253,6 +253,43 @@ on their keyboard.
 
 ***
 
+## ![lc#14](https://user-images.githubusercontent.com/88987864/213719692-96e650b2-94c3-44bb-92c3-ff955af02026.png)
+
+
+### Requirements
+This callout has no requirements
+
+### Description
+The motor vehicle accident callout spawns on random street locations in San Andreas. The user is prompted to deal with the situation by identifying witnesses and the involved. The scene is prepared with two vehicles and two drivers. There is a chance one vehicle have left the scene as well. Damage on vehicles can range from cracked windows and deformation to fires and explosions. Paramedics are dispatched as well and will check on all involved people on arrival.
+
+### Conclusion
+The callout ends in conclusion status if the player has;
+
+a) arrested either of the drivers
+
+b) killed either of the drivers
+
+c) spent too much time looking for witnesses or drivers
+
+### Termination
+The player can end the callout in termination status at any given time by pressing
+![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
+on their keyboard.
+
+### Callout subsystems
+
+[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
+
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+
+[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
+
+[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
+
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+
+***
+
 
 
 
