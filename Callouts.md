@@ -42,7 +42,7 @@ on their keyboard.
 This callout has no requirements.
 
 ### Description
-The burglary callout spawns on selected properties in San Andreas. The user is tasked with driving there before the timer expires. The scene has been prepared with a burglar, a duffelbag and evidence items. If the timer expires before the user arrives on location the search subsystem will be triggered and the user must attempt to locate witnesses and items rather quickly, because the suspect has now been told by the script to run away.
+The burglary callout spawns on selected properties in San Andreas. The user is tasked with driving there before the timer expires. The scene has been prepared with a burglar, a duffelbag and evidence items. Using a loud approach (police sirens) can spook the suspect. If the timer expires before the user arrives on location the search subsystem will be triggered and the user must attempt to locate witnesses and items rather quickly, because the suspect has now been told by the script to run away.
 
 Should the player make it to the location before the timer expires then the suspect most likely will remain on the property. The user can still collect witness statements and items.
 
