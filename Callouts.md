@@ -145,6 +145,46 @@ The player can end the callout in termination status at any given time by pressi
 
 ***
 
+## ![lc#11](https://user-images.githubusercontent.com/88987864/213707802-bc26d4a1-54bc-47a7-875f-403e0b23afae.png)
+
+
+### Requirements
+This callout has no requirements.
+
+### Description
+The civilian down callout spawns on set locations throughout San Andreas. The user is tasked with solving the crime. The scene has been prepared with a victim, a random amount of items and witnesses and a suspect. Witnesses has a chance to reveal the suspect to the user. If all evidence items are collected the user can decide for themselves if they want to continiue look for a suspect or end the callout.
+
+### Conclusion
+The callout ends in conclusion status if the player has;
+
+a) arrested the suspect
+
+b) killed the suspect
+
+c) spent too much time looking for items, witnesses and the suspect
+
+### Optional objectives
+a) collect witness statements
+
+b) collect evidence items
+
+### Termination
+The player can end the callout in termination status at any given time by pressing
+![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
+on their keyboard.
+
+### Callout subsystems
+
+[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
+
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+
+[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
+
+[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
+
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+
 
 
 
