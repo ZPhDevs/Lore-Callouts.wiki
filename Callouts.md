@@ -46,6 +46,8 @@ The burglary callout spawns on selected properties in San Andreas. The user is t
 
 Should the player make it to the location before the timer expires then the suspect most likely will remain on the property. The user can still collect witness statements and items.
 
+Any outstanding suspect will be sent to the Warrant-callout.
+
 ### Conclusion
 The callout ends in conclusion status if the player has;
 
@@ -152,7 +154,7 @@ The player can end the callout in termination status at any given time by pressi
 This callout has no requirements.
 
 ### Description
-The civilian down callout spawns on set locations throughout San Andreas. The user is tasked with solving the crime. The scene has been prepared with a victim, a random amount of items and witnesses and a suspect. Witnesses has a chance to reveal the suspect to the user. If all evidence items are collected the user can decide for themselves if they want to continiue look for a suspect or end the callout.
+The civilian down callout spawns on set locations throughout San Andreas. The user is tasked with solving the crime. The scene has been prepared with a victim, a random amount of items and witnesses and a suspect. Witnesses has a chance to reveal the suspect to the user. If all evidence items are collected the user can decide for themselves if they want to continiue look for a suspect or end the callout. Any outstanding suspect will be sent to the Warrant-callout.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
