@@ -32,7 +32,7 @@ on their keyboard.
 
 [Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
 
-[Crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
 
 ***
 
@@ -76,7 +76,7 @@ The player can end the callout in termination status at any given time by pressi
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
 
-[Crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
 
 ***
 
