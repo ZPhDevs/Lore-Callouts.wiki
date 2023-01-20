@@ -220,6 +220,39 @@ on their keyboard.
 
 ***
 
+## ![lc#13](https://user-images.githubusercontent.com/88987864/213715949-bad7f1f9-601b-4f25-81ed-37f1653aadfc.png)
+
+
+### Requirements
+This callout has no requirements
+
+### Description
+The drug deal callout spawns on a few shady locations around Los Santos. The user is tasked with going there and solve the crime. The scene has been prepared with a buyer, a dealer, contraband or narcotics and a vehicle. Using a loud approach (police sirens) can spook the suspects and cause them to flee. There are no scritped outcomes.
+
+### Conclusion
+The callout ends in conclusion status if the player has;
+
+a) arrested both suspects
+
+b) killed both robbers
+
+c) identified the buyer and arrested the dealer OR identified the dealer and arrested the buyer.
+
+### Termination
+The player can end the callout in termination status at any given time by pressing
+![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
+on their keyboard.
+
+### Callout subsystems
+
+[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
+
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+
+***
+
 
 
 
