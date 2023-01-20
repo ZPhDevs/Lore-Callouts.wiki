@@ -187,6 +187,39 @@ on their keyboard.
 
 [Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
 
+***
+
+## ![lc#12](https://user-images.githubusercontent.com/88987864/213713219-04c684da-a28b-429b-8ddf-c61a1b5368ef.png)
+
+
+### Requirements
+This callout has no requirements.
+
+### Description
+The disturbance callout spawns on random locations in San Andreas. It is split into scenarios. There are Domestic disturbance calls with loud vocal arguments, public intoxication, fist-fights and weapon brandishing calls. The scene is prepared with a suspect and a victim (except for public intoxication). The user is tasked with solving the situation as they please. There are no scripted outcomes, starting from the moment when the player arrives on scene. 
+
+### Conclusion
+The callout ends in conclusion status if the player has;
+
+a) arrested the suspect
+
+b) killed the suspect
+
+### Termination
+The player can end the callout in termination status at any given time by pressing
+![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
+on their keyboard.
+
+### Callout subsystems
+
+[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
+
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+
+***
+
 
 
 
