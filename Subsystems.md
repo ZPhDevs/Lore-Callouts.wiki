@@ -37,10 +37,17 @@ The summary subsystem is the callout summary displayed after each callout ends w
 ### ![lc#7](https://user-images.githubusercontent.com/88987864/211165813-029da86d-dea9-43f0-8caf-fa1b9784471a.png)
 
 
-
 ### Description
 The investigation subsystem is featured in selected callouts where the user is tasked with finding items and witnesses for detectives. Items and witnesses are found within the zone marked on the users minimap. Any outstanding suspect featured in an investigative callout will persist and can be called by the plugin later on. This is tied together with the Warrant callout where the user is given a chance to apprehend said suspect.
 
+
+***
+
+### ![lc#10](https://user-images.githubusercontent.com/88987864/213705624-93f56c63-a7db-49e0-a2d4-3f5bca24afdf.png)
+
+
+### Description
+The report crime subsystem is feature in selected callouts where the user can report crimes by holding down ![instruct-crime](https://user-images.githubusercontent.com/88987864/213706189-acb426f9-924b-4a99-9435-bb078d808e31.png) on their keyboard. This system was made as a replica system to the LSPDFR equivalent to allow users to decide when a pursuit will trigger.
 
 ***
 
