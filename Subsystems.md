@@ -66,7 +66,7 @@ The helicopter camera is a feature available from any seat inside the Police Mav
 
 
 ### Description
-The mobile phone subsystem is the plugin helper which allows the user to receive notices in a non intrusive and fluent manner. Users can call select contacts for services. Some are tied into callouts, while others are more miscellaneous. Contacts can also send the user text messages prompting them to go to certain locations for world events et cetera. The phone is brought up by pressing ![instruct-phone](https://user-images.githubusercontent.com/88987864/219491450-67879efe-5e7c-41db-8bf4-9ef60b72afbd.png) and then navigated the same way as in GTAV and GTAO.
+The mobile phone subsystem is the plugin helper which allows the user to receive notifications and prompts in a non intrusive and fluent manner. Users can call select contacts for services. Some are tied into callouts, while others are more miscellaneous. Contacts can also send the user text messages prompting them to go to certain locations for world events et cetera. The phone is brought up by pressing ![instruct-phone](https://user-images.githubusercontent.com/88987864/219491450-67879efe-5e7c-41db-8bf4-9ef60b72afbd.png) and then navigated the same way as in GTAV and GTAO.
 
 
 ***
