@@ -531,7 +531,7 @@ on their keyboard.
 
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
-[Helicam](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#-7)
+[Helicopter camera](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#-7)
 
 
 ***
