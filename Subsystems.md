@@ -51,6 +51,17 @@ The report crime subsystem is feature in selected callouts where the user can re
 
 ***
 
+### ![lc#22](https://user-images.githubusercontent.com/88987864/219488320-c10e1366-d52f-42d3-bbcd-54e07d032695.png)
+
+
+### Description
+The helicopter camera is a feature available from any seat inside the Police Maverick by pressing ![instruct-interact](https://user-images.githubusercontent.com/88987864/219489134-18f98680-955c-45f6-b7e8-105d31b45d06.png)
+.Pressing ![instruct-leftmb](https://user-images.githubusercontent.com/88987864/219489264-dbad64f9-d5d3-417b-b4e9-d49f42b9aee5.png)
+ allows users to scan pedestrians and vehicles. If they have flags the user will be given notice on their HUD. The user may also press ![instruct-rightmb](https://user-images.githubusercontent.com/88987864/219489299-bafb168e-df30-462c-969b-2c9a32d24757.png) to order grounds units to apprehend any human target and pull over any vehicle. The subsystem scans for existing police units in the game world before spawning new ones. The HUD, a scaleform from singleplayer, provides the user with directions, altitude and arrows for targets and waypoints.
+
+***
+
+
 
 
 
