@@ -64,9 +64,26 @@ The helicopter camera is a feature available from any seat inside the Police Mav
 ### ![lc#23](https://user-images.githubusercontent.com/88987864/219490708-05b076b3-91a8-40b5-baa5-f2f00f41a9f1.png)
 
 
-
 ### Description
 The mobile phone subsystem is the plugin helper which allows the user to receive notifications and prompts in a non intrusive and fluent manner. Users can call select contacts for services. Some options are tied to callouts, while others are more miscellaneous. Contacts can also send the user text messages prompting them to go to certain locations for world events et cetera. The phone is brought up by pressing ![instruct-phone](https://user-images.githubusercontent.com/88987864/219491450-67879efe-5e7c-41db-8bf4-9ef60b72afbd.png) and then navigated the same way as in GTAV and GTAO.
+
+
+***
+
+### ![lc#24](https://user-images.githubusercontent.com/88987864/219777251-70387412-3b72-439c-bd54-f2668af56dd2.png)
+
+
+### Description
+The dynamic vehicle search subsystem allows the player to search vehicles without taking up any additional keybinds. Simply walk up to any vehicle and open the doors by pressing ![instruct-interact](https://user-images.githubusercontent.com/88987864/219489134-18f98680-955c-45f6-b7e8-105d31b45d06.png) to search the interior around that seat. Any drugs, weapons or contraband will be displayed in the same manner LSPDFR displays them after frisking a pedestrian.
+
+
+***
+
+### ![lc#25](https://user-images.githubusercontent.com/88987864/219778179-cc0e0fe1-6165-4931-b4bf-d6b74069e9b2.png) 
+
+
+### Description
+The vehicle control subsystem is a feature which in its current state allows users to control their indicators by pressing ![instruct-keyleft](https://user-images.githubusercontent.com/88987864/219778827-008e30fb-78c1-4d30-bc98-c815238a7f68.png) and ![instruct-keyright](https://user-images.githubusercontent.com/88987864/219778869-c47f71c2-cb3c-4703-8979-397905eb9ac2.png) respectively. Brake lights are automatically lit when the vehicle is stationary.
 
 
 ***
