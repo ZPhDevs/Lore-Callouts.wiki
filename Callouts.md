@@ -91,7 +91,7 @@ This callout has no requirements.
 
 ### Description
 The convoy callout spawns near police stations in San Andreas. The user is tasked with providing escort to Bolingbroke Penitentiary in Blaine County.
-The callout features a police van, a police officer, a convict and chase vehicle with a shooter. If the police oficer dies, the user must take control of the van. 
+The callout features a police van, a police officer, a convict and chase vehicle with a shooter. If the police officer is killed, the user must take control of the van. 
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
