@@ -116,7 +116,7 @@ The player can end the callout in termination status at any given time by pressi
 
 ***
 
-![lc#9](https://user-images.githubusercontent.com/88987864/211166663-ba07a1c9-0487-4c19-8f8a-bc6adea6a073.png)
+![lc#9](https://user-images.githubusercontent.com/88987864/224537376-e8f337b9-03ec-49d9-afa8-1dba94551c75.png)
 
 ### Requirements
 This callout has no requirements.
