@@ -122,7 +122,7 @@ The player can end the callout in termination status at any given time by pressi
 This callout has no requirements.
 
 ### Description
-The suspicious vehicle callout spawns on locations used by Special Cargo missions in GTA Online and is the police equivalent. The user is tasked with locating the suspicious vehicle and seize any goods inside. The scene is prepared with the suspicious vehicle, an item, a protagonist and two gang members with a vehicle each. The protagonist will eventually arrive and the user can decide if they want to arrest them straight away or follow the van to the warehouse.
+The criminal activity callout spawns on locations used by Special Cargo missions in GTA Online and is the police equivalent. The scene is prepared with the suspicious vehicle, an item, a protagonist and sometimes gang members. There are two scenarios available. In the first one, the user is tasked with locating a suspicious vehicle and seize any goods inside. In the second one, the user must prevent a sale from going through.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
@@ -131,10 +131,10 @@ a) apprehended the protagonist
 
 b) killed the protagonist
 
+c) delivered the contraband to a police station
+
 ### Optional objectives
 a) kill or apprehend gang members
-
-b) seize and collect vehicle goods
 
 ### Termination
 The player can end the callout in termination status at any given time by pressing
