@@ -119,7 +119,7 @@ The player can end the callout in termination status at any given time by pressi
 ![lc#9](https://user-images.githubusercontent.com/88987864/224537376-e8f337b9-03ec-49d9-afa8-1dba94551c75.png)
 
 ### Requirements
-This callout has no requirements.
+This callout requires a Police Transport (or a Police Predator if the callout is amphibious)
 
 ### Description
 The criminal activity callout spawns on locations used by Special Cargo missions in GTA Online and is the police equivalent. The scene is prepared with the suspicious vehicle, an item, a protagonist and sometimes gang members. There are two scenarios available. In the first one, the user is tasked with locating a suspicious vehicle and seize any goods inside. In the second one, the user must prevent a sale from going through.
