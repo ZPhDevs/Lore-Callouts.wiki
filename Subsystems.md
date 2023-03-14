@@ -88,6 +88,14 @@ The vehicle control subsystem is a feature which in its current state allows use
 
 ***
 
+### ![lc#26](https://user-images.githubusercontent.com/88987864/224940953-0184c68b-ca1f-4d48-8d15-2d6f3f077c79.png)
+
+
+### Description
+The body interaction subsystem is a system which allows the user to interact with bodies in the game world. Holding ![instruct-interact](https://user-images.githubusercontent.com/88987864/219489134-18f98680-955c-45f6-b7e8-105d31b45d06.png) near a dead pedestrian triggers this feature.
+
+
+***
 
 
 
