@@ -19,7 +19,7 @@ a) arrested both bank robbers
 b) killed both bank robbers
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
@@ -63,7 +63,7 @@ a) collect witness statements
 b) collect evidence items
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
  on their keyboard.
 
@@ -104,7 +104,7 @@ b) successfully delivered the convict to Bolingbroke Penitentiary
 a) kill or apprehend the shooter
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
  on their keyboard.
 
@@ -137,7 +137,7 @@ c) delivered the contraband to a police station
 a) kill or apprehend gang members
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
  on their keyboard.
 
@@ -173,7 +173,7 @@ a) collect witness statements
 b) collect evidence items
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
@@ -210,7 +210,7 @@ a) arrested the suspect
 b) killed the suspect
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
@@ -243,7 +243,7 @@ b) killed both robbers
 c) identified the buyer and arrested the dealer OR identified the dealer and arrested the buyer.
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
@@ -276,7 +276,7 @@ b) killed either of the drivers
 c) spent too much time looking for witnesses or drivers
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
@@ -313,7 +313,7 @@ b) killed the suspect
 c) spent too much time looking for a fleeing suspect
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
@@ -350,7 +350,7 @@ b) killed the suspect
 c) spent too much time looking for witnesses or a fleeing suspect
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
@@ -385,7 +385,7 @@ a) arrested the suspect
 b) killed the suspect
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
@@ -416,7 +416,7 @@ b) killed either of the suspectst
 c) spent too much time looking for fleeing suspects
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
@@ -452,7 +452,7 @@ b) killed the suspect
 d) spent too much time looking for the suspect
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
@@ -489,7 +489,7 @@ b) killed the suspect
 d) spent too much time looking for the suspect
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
@@ -521,7 +521,7 @@ b) killed the suspect
 d) spent too much time looking for the suspect
 
 ### Termination
-The player can end the callout in termination status at any given time by pressing
+The player can end the callout in termination status at any given time by holding down
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
