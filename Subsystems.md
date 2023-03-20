@@ -12,7 +12,7 @@ The timer subsystem displays a HUD-element on the bottom-right corner of the scr
 ### ![lc#4](https://user-images.githubusercontent.com/88987864/211150690-f419ab0c-f658-408a-8992-9d5bceed74ce.png)
 
 ### Description
-The termination subsystem allows the user to end all Lore Callout callouts at any given time by pressing ![image](https://user-images.githubusercontent.com/88987864/211150747-32793012-0d8f-4088-8ced-b7ca566b5614.png) on their keyboard. It then displays a summary for what the player achieved up until termination.
+The termination subsystem allows the user to end all Lore Callout callouts at any given time by holding down ![image](https://user-images.githubusercontent.com/88987864/211150747-32793012-0d8f-4088-8ced-b7ca566b5614.png) on their keyboard. It then displays a summary for what the player achieved up until termination.
 
 
 ***
