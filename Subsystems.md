@@ -29,7 +29,7 @@ The search subsystem is a feature which tasks the user with locating a callout s
 
 
 ### Description
-The summary subsystem is the callout summary displayed after each callout ends which gives the user feedback on what they achieved and what what they can improve upon if they missed anything.
+The summary subsystem is the callout summary displayed after each callout ends which gives the user feedback on what they achieved and what they can improve upon if they missed anything.
 
 
 ***
@@ -74,7 +74,7 @@ The mobile phone subsystem is the plugin helper which allows the user to receive
 
 
 ### Description
-The dynamic vehicle search subsystem allows the player to search vehicles without taking up any additional keybinds. Simply walk up to any vehicle and open the doors by pressing ![instruct-interact](https://user-images.githubusercontent.com/88987864/219489134-18f98680-955c-45f6-b7e8-105d31b45d06.png) to search the interior around that seat. Any drugs, weapons or contraband will be displayed in the same manner LSPDFR displays them after frisking a pedestrian.
+The dynamic vehicle search subsystem allows the player to search vehicles without taking up any additional keybinds. Simply walk up to any vehicle and hold down ![instruct-interact](https://user-images.githubusercontent.com/88987864/219489134-18f98680-955c-45f6-b7e8-105d31b45d06.png) to search the interior around that seat. Any drugs, weapons or contraband will be displayed in the same manner LSPDFR displays them after frisking a pedestrian.
 
 
 ***
