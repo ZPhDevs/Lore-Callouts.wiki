@@ -600,6 +600,34 @@ on their keyboard.
 
 ***
 
+## ![lc#29](https://github.com/ZPhDevs/Lore-Callouts/assets/88987864/051ae5a3-a786-4780-8bd3-242c894b05a7)
+
+### Requirements
+This callout has no requirements.
+
+### Description
+The vicious animal callout spawns on state wilderness locations in San Andreas. The user is tasked with killing a vicious animal within the callout search area. The scene is prepared with an animal.
+
+### Conclusion
+The callout ends in conclusion status if the player has;
+
+a) killed the animal
+
+b) spent too much time looking for the animal
+
+### Termination
+The player can end the callout in termination status at any given time by holding down
+![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
+on their keyboard.
+
+### Callout subsystems
+
+[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
+
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+
+***
+
 
 
 
