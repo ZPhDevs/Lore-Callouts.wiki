@@ -536,6 +536,38 @@ on their keyboard.
 
 ***
 
+## ![lc#27](https://github.com/ZPhDevs/Lore-Callouts/assets/88987864/c735f7a3-3db6-4ef7-8fef-d0cd148ff83f)
+
+### Requirements
+This callout has no requirements
+
+### Description
+The shoplifting callout spawns on store locations in San Andreas. The user is tasked with apprehending a fleeing thief and collecting witness statements. The scene is prepared with a suspect and a shopkeeper. There may be witnesses if there are any pedestrians within the callout search area.
+
+### Conclusion
+The callout ends in conclusion status if the player has;
+
+a) arrested the thief
+
+b) collected all evidence items and the callout timer has expired
+
+### Termination
+The player can end the callout in termination status at any given time by holding down
+![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
+on their keyboard.
+
+### Callout subsystems
+
+[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
+
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+
+[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
+
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+
+***
+
 
 
 
