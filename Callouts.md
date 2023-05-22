@@ -539,7 +539,7 @@ on their keyboard.
 ## ![lc#27](https://github.com/ZPhDevs/Lore-Callouts/assets/88987864/c735f7a3-3db6-4ef7-8fef-d0cd148ff83f)
 
 ### Requirements
-This callout has no requirements
+This callout has no requirements.
 
 ### Description
 The shoplifting callout spawns on store locations in San Andreas. The user is tasked with apprehending a fleeing thief and collecting witness statements. The scene is prepared with a suspect and a shopkeeper. There may be witnesses if there are any pedestrians within the callout search area.
@@ -562,7 +562,39 @@ on their keyboard.
 
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
-[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+
+***
+
+## ![lc#28](https://github.com/ZPhDevs/Lore-Callouts/assets/88987864/e1312a86-302d-44b9-8036-1d3c9f4d8504)
+
+### Requirements
+This callout has no requirements.
+
+### Description
+The traffic stop callout spawns on road locations in San Andreas. The user is tasked with assisting in a traffic stop. There are three variations to this callout. The suspect may comply and no input is required. They may also resist and a pursuit will trigger. In the final scenario the user must stand at the backup position on the right hand side of the vehicle and is given the option to investigate further. The scene is prepared with a cop and a suspect, both with vehicles.
+
+### Conclusion
+The callout ends in conclusion status if the player has;
+
+a) stood and allowed the traffic stop to conclude
+
+b) arrested or killed the fleeing suspect in a pursuit
+
+c) entered their cruiser after the invesigation was handed over to the player
+
+d) arrested the suspect after the invesigation was handed over to the player
+
+### Termination
+The player can end the callout in termination status at any given time by holding down
+![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
+on their keyboard.
+
+### Callout subsystems
+
+[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
+
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
 
