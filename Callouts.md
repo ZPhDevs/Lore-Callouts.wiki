@@ -581,9 +581,9 @@ a) stood and allowed the traffic stop to conclude
 
 b) arrested or killed the fleeing suspect in a pursuit
 
-c) entered their cruiser after the invesigation was handed over to the player
+c) entered their cruiser after the investigation was handed over to the player
 
-d) arrested the suspect after the invesigation was handed over to the player
+d) arrested the suspect after the investigation was handed over to the player
 
 ### Termination
 The player can end the callout in termination status at any given time by holding down
