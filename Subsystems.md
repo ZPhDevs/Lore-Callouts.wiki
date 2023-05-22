@@ -79,15 +79,6 @@ The dynamic vehicle search subsystem allows the player to search vehicles withou
 
 ***
 
-### ![lc#25](https://user-images.githubusercontent.com/88987864/219778179-cc0e0fe1-6165-4931-b4bf-d6b74069e9b2.png) 
-
-
-### Description
-The vehicle control subsystem is a feature which in its current state allows users to control their indicators by pressing ![instruct-keyleft](https://user-images.githubusercontent.com/88987864/219778827-008e30fb-78c1-4d30-bc98-c815238a7f68.png) and ![instruct-keyright](https://user-images.githubusercontent.com/88987864/219778869-c47f71c2-cb3c-4703-8979-397905eb9ac2.png) respectively. Brake lights are automatically lit when the vehicle is stationary.
-
-
-***
-
 ### ![lc#26](https://user-images.githubusercontent.com/88987864/224940953-0184c68b-ca1f-4d48-8d15-2d6f3f077c79.png)
 
 
