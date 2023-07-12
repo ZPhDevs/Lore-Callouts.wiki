@@ -477,12 +477,12 @@ on their keyboard.
 This callout requires an outstanding suspect from other callouts.
 
 ### Description
-The trespassing callout spawns on properties in San Andreas. The user is tasked with going to the location to serve an arrest warrant. The scene has been prepared with an outstanding suspect from the session. The person will wander freely and may slip away if too much time is spent looking.
+The trespassing callout spawns on properties in San Andreas. The user is tasked with going to the location to serve an arrest warrant or fetch a suspect for a court summon. The scene has been prepared with an outstanding suspect from the current or any previous session. The person will wander freely and may slip away if too much time is spent looking.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
 
-a) arrested the suspect
+a) arrested the suspect (and trasported them to a nearby court building for the court scenario)
 
 b) killed the suspect
 
