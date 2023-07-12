@@ -482,7 +482,7 @@ The trespassing callout spawns on properties in San Andreas. The user is tasked 
 ### Conclusion
 The callout ends in conclusion status if the player has;
 
-a) arrested the suspect (and trasported them to a nearby court building for the court scenario)
+a) arrested the suspect (and transported them to a nearby court building for the court scenario)
 
 b) killed the suspect
 
@@ -498,40 +498,6 @@ on their keyboard.
 [Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
 
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
-
-
-***
-
-## ![lc#21](https://user-images.githubusercontent.com/88987864/219487575-f1514ff4-4681-43b0-b670-2fcfae82c465.png)
-
-
-### Requirements
-This callout requires the player to be inside a police helicopter.
-
-### Description
-The helicopter support callout spawns on random locations in San Andreas. The user is tasked with catching up to the suspect in order to assist ground units with directions. The scene has been prepared with a suspect and a police officer, both inside their respective vehicles. 
-
-### Conclusion
-The callout ends in conclusion status if the player has;
-
-a) arrested the suspect
-
-b) killed the suspect
-
-d) spent too much time looking for the suspect
-
-### Termination
-The player can end the callout in termination status at any given time by holding down
-![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
-on their keyboard.
-
-### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
-
-[Helicopter camera](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#-7)
 
 
 ***
