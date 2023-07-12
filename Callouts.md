@@ -375,7 +375,7 @@ on their keyboard.
 This callout has no requirements.
 
 ### Description
-The suspect resisting arrest spawns randomly in San Andreas. A basic and straight forward call prompting the user to assist a fellow officer in apprehending a fleeing suspect. The scene is prepared with a police vehicle, a police officer (LSSD or LSPD based on what zone they are in) and a suspect. 
+The suspect resisting arrest spawns randomly in San Andreas. A basic and straight forward call prompting the user to assist a fellow officer in apprehending a fleeing suspect. The scene is prepared with a police vehicle, a police officer (LSSD or LSPD based on what zone they are in) and a suspect.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
@@ -394,6 +394,8 @@ on their keyboard.
 [Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
 
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+
+[Helicopter camera](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#-7)
 
 ***
 
