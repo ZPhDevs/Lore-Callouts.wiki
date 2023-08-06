@@ -4,7 +4,7 @@
 
 [Callouts](https://github.com/ZPhDevs/Lore-Callouts/wiki/Callouts/)
 
-[Scripts](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems/)
+[Scripts](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts/)
 
 [Folder structure](https://github.com/ZPhDevs/Lore-Callouts/wiki/Folder-structure/)
 
