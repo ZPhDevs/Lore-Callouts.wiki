@@ -15,7 +15,7 @@ The summary subsystem is the callout summary displayed after each callout ends w
 ### ![lc#7](https://user-images.githubusercontent.com/88987864/211165813-029da86d-dea9-43f0-8caf-fa1b9784471a.png)
 
 ### Description
-The investigation subsystem is featured in selected callouts where the user is tasked with finding items and witnesses for detectives. Items and witnesses are found within the zone marked on the users minimap. Any outstanding suspect featured in an investigative callout will be stored inside an external plugin file (suspects.dat) and will be sent to the Warrant callout. This file persists through sessions and can be removed manually if the player wants to start over.
+The investigation subsystem is featured in selected callouts where the user is tasked with finding items and witnesses for detectives. Items and witnesses are found within the zone marked on the users minimap. Any outstanding suspect featured in an investigative callout will be stored inside an external plugin file (suspects.dat found under_ /.../Plugins/LSPDFR/Lore Callouts_) and will be sent to the Warrant callout. This file persists through sessions and can be removed manually if the player wants to start over.
 
 ***
 
