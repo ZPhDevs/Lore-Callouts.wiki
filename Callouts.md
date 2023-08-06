@@ -23,7 +23,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
 
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
@@ -63,7 +63,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
  on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
 
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
@@ -100,7 +100,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
  on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 ***
@@ -132,7 +132,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
  on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 ***
@@ -164,7 +164,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
@@ -197,7 +197,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
@@ -228,7 +228,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
@@ -257,7 +257,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
@@ -288,7 +288,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
@@ -320,7 +320,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
@@ -350,7 +350,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Helicopter camera](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#-7)
@@ -379,7 +379,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
 
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
@@ -410,7 +410,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
@@ -443,7 +443,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
@@ -470,7 +470,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
@@ -503,7 +503,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
@@ -530,7 +530,7 @@ The player can end the callout in termination status at any given time by holdin
 ![instruct-delete](https://user-images.githubusercontent.com/88987864/211149255-3f5ddd4d-43c5-4401-a078-1409f7f02260.png)
 on their keyboard.
 
-### Callout subsystems
+### Callout scripts
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 ***
