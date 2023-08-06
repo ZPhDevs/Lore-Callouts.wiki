@@ -6,5 +6,5 @@
 
 [Scripts](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems/)
 
-[Folder structure] (https://github.com/ZPhDevs/Lore-Callouts/wiki/Folder-structure)
+[Folder structure](https://github.com/ZPhDevs/Lore-Callouts/wiki/Folder-structure/)
 
