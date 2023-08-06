@@ -24,11 +24,11 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
+[Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description)
 
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-5)
 
 ***
 
@@ -64,15 +64,15 @@ The player can end the callout in termination status at any given time by holdin
  on their keyboard.
 
 ### Callout scripts
-[Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
+[Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description)
 
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
+[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-4)
 
-[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-5)
 
-[Mobile phone](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#-7)
+[Mobile phone](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#-7)
 
 ***
 
@@ -101,7 +101,7 @@ The player can end the callout in termination status at any given time by holdin
  on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
 ***
 
@@ -133,7 +133,7 @@ The player can end the callout in termination status at any given time by holdin
  on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
 ***
 
@@ -165,13 +165,13 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
+[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-4)
 
-[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-5)
 
-[Mobile phone](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#-7)
+[Mobile phone](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#-7)
 
 ***
 
@@ -198,11 +198,11 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-5)
 
-[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
+[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-4)
 
 ***
 
@@ -229,9 +229,9 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-5)
 
 ***
 
@@ -258,11 +258,11 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
+[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-4)
 
-[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-5)
 
 ***
 
@@ -289,11 +289,11 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
+[Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description)
 
-[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-5)
 
 ***
 
@@ -321,11 +321,11 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
+[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-4)
 
-[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-5)
 
 ***
 
@@ -351,9 +351,9 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Helicopter camera](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#-7)
+[Helicopter camera](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#-7)
 
 ***
 
@@ -380,11 +380,11 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
+[Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description)
 
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-5)
 
 ***
 
@@ -411,11 +411,11 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
+[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-4)
 
-[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-5)
 
 ***
 
@@ -444,9 +444,9 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
+[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-4)
 
 ***
 
@@ -471,11 +471,11 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
+[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-4)
 
-[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-5)
 
 ***
 
@@ -504,9 +504,9 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
-[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+[Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-5)
 
 ***
 
@@ -531,7 +531,7 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout scripts
-[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+[Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Scripts#description-3)
 
 ***
 
