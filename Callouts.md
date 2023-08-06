@@ -26,11 +26,7 @@ on their keyboard.
 ### Callout subsystems
 [Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
 
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
-
-[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
 
 [Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
 
@@ -42,9 +38,9 @@ on their keyboard.
 This callout has no requirements.
 
 ### Description
-The burglary callout spawns on selected properties in San Andreas. The user is tasked with driving there before the timer expires. The scene has been prepared with a burglar, a duffelbag and evidence items. Using a loud approach (police sirens) can spook the suspect and cause them to flee. If the timer expires before the user arrives on location the search subsystem will be triggered and the user must attempt to locate witnesses and items rather quickly, because the suspect has now been told by the script to run away.
+The burglary callout spawns on selected properties in San Andreas. The user is tasked with driving there before the timer expires. The scene has been prepared with a burglar with contraband and evidence items. Using a loud approach (police sirens) can spook the suspect and cause them to flee. If the timer expires before the user arrives on location a pursuit will be triggered and the user must try to catch up to the suspect.
 
-Should the player make it to the location before the timer expires then the suspect most likely will remain on the property. The user can still collect witness statements and items.
+Should the player make it to the location before the timer expires then the suspect most likely will remain on the property. The user must then collect items and witness statements to further progress their case which then will be sent to the Warrant callout
 
 Any outstanding suspect will be sent to the Warrant-callout.
 
@@ -70,11 +66,7 @@ The player can end the callout in termination status at any given time by holdin
 ### Callout subsystems
 [Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
 
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
-
-[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
 
@@ -91,7 +83,7 @@ This callout has no requirements.
 
 ### Description
 The convoy callout spawns near police stations in San Andreas. The user is tasked with providing escort to Bolingbroke Penitentiary in Blaine County.
-The callout features a police van, a police officer, a convict and chase vehicle with a shooter. If the police officer is killed, the user must take control of the van. 
+The callout features a police van, a police officer, a convict and a chase vehicle with a suspect inside. If the police officer is killed, the user must take control of the van and delvier the convict to the prison.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
@@ -101,7 +93,7 @@ a) successfully escorted the transport to Bolingbroke Penitentiary
 b) successfully delivered the convict to Bolingbroke Penitentiary
 
 ### Optional objectives
-a) kill or apprehend the shooter
+a) kill or apprehend the agressive suspect
 
 ### Termination
 The player can end the callout in termination status at any given time by holding down
@@ -109,9 +101,6 @@ The player can end the callout in termination status at any given time by holdin
  on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 ***
@@ -122,7 +111,7 @@ The player can end the callout in termination status at any given time by holdin
 This callout requires a Police Transport (or a Police Predator if the callout is amphibious)
 
 ### Description
-The criminal activity callout spawns on locations used by Special Cargo missions in GTA Online and is the police equivalent. The scene is prepared with the suspicious vehicle, an item, a protagonist and sometimes gang members. There are two scenarios available. In the first one, the user is tasked with locating a suspicious vehicle and seize any goods inside. In the second one, the user must prevent a sale from going through.
+The criminal activity callout spawns on locations used by Special Cargo missions in GTA Online and is the police equivalent of said mission. The scene is prepared with the suspicious vehicle, an item, a protagonist and sometimes gang members. There are two scenarios available. In the first one, the user is tasked with locating a suspicious vehicle and seize any goods inside. In the second one, the user must prevent a sale from going through on sea.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
@@ -131,7 +120,9 @@ a) apprehended the protagonist
 
 b) killed the protagonist
 
-c) delivered the contraband to a police station
+c) delivered the contraband to a police station*
+
+_*This does not apply on the amphibious version of the callout _
 
 ### Optional objectives
 a) kill or apprehend gang members
@@ -142,21 +133,17 @@ The player can end the callout in termination status at any given time by holdin
  on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 ***
 
 ## ![lc#11](https://user-images.githubusercontent.com/88987864/213707802-bc26d4a1-54bc-47a7-875f-403e0b23afae.png)
 
-
 ### Requirements
 This callout has no requirements.
 
 ### Description
-The civilian down callout spawns on set locations throughout San Andreas. The user is tasked with solving the crime. The scene has been prepared with a victim, a random amount of items and witnesses and a suspect. Witnesses has a chance to reveal the suspect to the user. If all evidence items are collected the user can decide for themselves if they want to continiue look for a suspect or end the callout. Any outstanding suspect will be sent to the Warrant-callout.
+The civilian down callout spawns on set locations throughout San Andreas. The user is tasked with solving the crime. The scene has been prepared with a victim, a random amount of items and witnesses and a suspect. Witnesses has a chance to reveal the suspect to the user. If all evidence items are collected the user can decide for themselves if they want to continiue look for a suspect or end the callout. Any outstanding suspect will be sent to the Warrant callout.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
@@ -178,12 +165,7 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
-
-[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
 
@@ -195,12 +177,13 @@ on their keyboard.
 
 ## ![lc#12](https://user-images.githubusercontent.com/88987864/213713219-04c684da-a28b-429b-8ddf-c61a1b5368ef.png)
 
-
 ### Requirements
 This callout has no requirements.
 
 ### Description
-The disturbance callout spawns on random locations in San Andreas. It is split into scenarios. There are Domestic disturbance calls with loud vocal arguments, public intoxication, fist-fights and weapon brandishing calls. The scene is prepared with a suspect and a victim (except for public intoxication). The user is tasked with solving the situation as they please. There are no scripted outcomes, starting from the moment when the player arrives on scene. 
+The disturbance callout spawns on random locations in San Andreas. It is split into multiple different scenarios. There are Domestic disturbance calls with loud vocal arguments, public intoxication, fist-fights and weapon brandishing calls. The scene is prepared with a suspect and a victim*. The user is tasked with solving the situation as they please. There are no scripted outcomes, starting from the moment when the player arrives on scene. 
+
+*_Tis does not apply to the Public intoxication scenario._
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
@@ -215,23 +198,21 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
+
+[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
 
 ***
 
 ## ![lc#13](https://user-images.githubusercontent.com/88987864/213715949-bad7f1f9-601b-4f25-81ed-37f1653aadfc.png)
 
-
 ### Requirements
 This callout has no requirements
 
 ### Description
-The drug deal callout spawns on a few shady locations around Los Santos. The user is tasked with going there and solve the crime. The scene has been prepared with a buyer, a dealer, contraband or narcotics and a vehicle. Using a loud approach (police sirens) can spook the suspects and cause them to flee. There are no scritped outcomes.
+The drug deal callout spawns on a few shady locations around Los Santos. The user is tasked with going there and solve the crime. The scene has been prepared with a buyer, a dealer, contraband, weapons or narcotics and a vehicle. Using a loud approach (police sirens) can spook the suspects and cause them to flee. There are no scritped outcomes.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
@@ -240,7 +221,7 @@ a) arrested both suspects
 
 b) killed both robbers
 
-c) identified the buyer and arrested the dealer OR identified the dealer and arrested the buyer.
+c) entered their cruiser when prompted to conlude the investigation
 
 ### Termination
 The player can end the callout in termination status at any given time by holding down
@@ -248,9 +229,6 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
@@ -259,19 +237,18 @@ on their keyboard.
 
 ## ![lc#14](https://user-images.githubusercontent.com/88987864/213719692-96e650b2-94c3-44bb-92c3-ff955af02026.png)
 
-
 ### Requirements
 This callout has no requirements.
 
 ### Description
-The motor vehicle accident callout spawns on random street locations in San Andreas. The user is prompted to deal with the situation by identifying witnesses and the involved. The scene is prepared with two vehicles and two drivers. There is a chance one vehicle have left the scene as well. Damage on vehicles can range from cracked windows and deformation to fires and explosions. Paramedics are dispatched as well and will check on all involved people on arrival. Any witness has the chance to reveal a fleeing suspect and trigger a search.  Any outstanding suspect is sent to the Warrant-callout.
+The motor vehicle accident callout spawns on random street locations in San Andreas. The user is prompted to deal with the situation by identifying witnesses, the suspect and the victim. The scene is prepared with two vehicles and two drivers. There is a chance one vehicle have left the scene as well. Damage on vehicles can range from cracked windows and deformation to fires and explosions. Paramedics are dispatched as well and will check on all involved people on arrival. Any witness has the chance to reveal a fleeing suspect.  Any outstanding suspect is sent to the Warrant-callout.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
 
-a) arrested either of the drivers
+a) arrested the suspect
 
-b) killed either of the drivers
+b) killed the suspect
 
 c) spent too much time looking for witnesses or drivers
 
@@ -281,12 +258,7 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
-
-[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
 
@@ -296,12 +268,11 @@ on their keyboard.
 
 ## ![lc#15](https://user-images.githubusercontent.com/88987864/213728220-52408091-24e3-474f-9cdb-c125aeee4ee5.png)
 
-
 ### Requirements
 This callout has no requirements.
 
 ### Description
-The mugging callout spawns on sidewalks and plazas in San Andreas. The user is tasked with going to the location against a timer. The scene is prepared with a suspect holding a victim at gunpoint. If the timer expires before the user arrives, a search will be triggered through the search subsystem. Should the user make it to the scene within the time limit, the user is prompted to report the crime and intervene.
+The mugging callout spawns on shady locations in San Andreas. The user is tasked with going to the location against a timer. The scene is prepared with a suspect holding a victim at gunpoint. If the timer expires before the user arrives a pursuit whill be triggered. Should the user make it to the scene within the time limit, the user is prompted to report the crime and intervene.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
@@ -318,12 +289,7 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
-
-[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
 
 [Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
 
@@ -338,7 +304,7 @@ on their keyboard.
 This callout has no requirements.
 
 ### Description
-The pedestrian struck by a vehicle callout spawns on roads with sidewalks in San Andreas. Much like in the motor vehicle accident callout, the user is tasked with going to the location and deal with the situation by identifying people involved and hearing witnesses. The scene is prepared with a vehicle and a victim. There is a chance the vehicle have left the scene. The victim could also be either fatally or minorly injured. Paramedics are dispatched as well and will check on anyone involved in the accident. Any witness has the chance to reveal a fleeing suspect and trigger a search. Any outstanding suspect is sent to the Warrant-callout.
+The pedestrian struck by a vehicle callout spawns on roads with sidewalks in San Andreas. Much like in the motor vehicle accident callout, the user is tasked with going to the location and deal with the situation by identifying people involved and hearing witnesses. The scene is prepared with a vehicle and a victim. There is a chance the vehicle have left the scene. The victim could also be either fatally or minorly injured. Paramedics are dispatched as well and will check on anyone involved in the accident. Any witness has the chance to reveal a fleeing suspect. Any outstanding suspect is sent to the Warrant callout.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
@@ -355,12 +321,7 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
-
-[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
 
@@ -390,9 +351,6 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Helicopter camera](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#-7)
@@ -401,19 +359,18 @@ on their keyboard.
 
 ## ![lc#18](https://user-images.githubusercontent.com/88987864/213731590-b91fd512-3779-47ef-998c-6ff0c7525ffd.png)
 
-
 ### Requirements
 This callout has no requirements.
 
 ### Description
-The street race callout spawns on main roads in San Andreas. The user is tasked with going to the location against a timer. The scene has been prepared with two vehicles and two drivers. If the timer expires, a search will be triggered through the search subsystem and the user must find either of the drivers. Should the user arrive before the time runs out they may either pull over involved vehicles or report the crime if the drivers are resisting.
+The street race callout spawns on main roads in San Andreas. The user is tasked with going to the location against a timer. The scene has been prepared with two vehicles and two drivers. When the timer expires a pursuit will be triggered and the racers will begin their impromptu race.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
 
-a) arrested either of the suspects
+a) arrested either/both of the suspects after the pursuit ends
 
-b) killed either of the suspectst
+b) killed either/both the suspectst after the pursuit ends
 
 c) spent too much time looking for fleeing suspects
 
@@ -425,18 +382,13 @@ on their keyboard.
 ### Callout subsystems
 [Timer](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description)
 
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
-
-[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
 
 [Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
 
 ***
 
 ## ![lc#19](https://user-images.githubusercontent.com/88987864/213732753-10a82c11-c11b-4110-8c6e-b4c35814e925.png)
-
 
 ### Requirements
 This callout has no requirements.
@@ -459,12 +411,7 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
-
-[Search](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-2)
 
 [Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
 
@@ -474,21 +421,22 @@ on their keyboard.
 
 ## ![lc#20](https://user-images.githubusercontent.com/88987864/213733673-5927b764-675b-43d6-a0e1-d07ac143fe0d.png)
 
-
 ### Requirements
 This callout requires an outstanding suspect from other callouts.
 
 ### Description
-The trespassing callout spawns on properties in San Andreas. The user is tasked with going to the location to serve an arrest warrant or fetch a suspect for a court summon. The scene has been prepared with an outstanding suspect from the current or any previous session. The person will wander freely and may slip away if too much time is spent looking.
+The warrant callout spawns on properties in San Andreas. The user is tasked with going to the location to serve an arrest warrant or fetch a suspect for a court summon. The scene has been prepared with an outstanding suspect from the current or any previous session. The person will wander freely and may slip away if too much time is spent looking.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
 
-a) arrested the suspect (and transported them to a nearby court building for the court scenario)
+a) arrested the suspect*
 
 b) killed the suspect
 
 d) spent too much time looking for the suspect
+
+*_and transported them to a nearby court building for the court scenario._
 
 ### Termination
 The player can end the callout in termination status at any given time by holding down
@@ -496,11 +444,9 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
+[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
 
 ***
 
@@ -510,7 +456,7 @@ on their keyboard.
 This callout has no requirements.
 
 ### Description
-The shoplifting callout spawns on store locations in San Andreas. The user is tasked with apprehending a fleeing thief and collecting witness statements. The scene is prepared with a suspect and a shopkeeper. There may be witnesses if there are any pedestrians within the callout search area.
+The shoplifting callout spawns on store locations in San Andreas. The user is tasked with apprehending a fleeing thief and collecting witness statements. The scene is prepared with a suspect and a shopkeeper. There may be witnesses if there are any pedestrians within the callout search area. The shopkeeper may try to apprehend the suspect on their own before the player arrives.
 
 ### Conclusion
 The callout ends in conclusion status if the player has;
@@ -525,10 +471,9 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
+
+[Investigation](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-4)
 
 [Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
 
@@ -559,9 +504,6 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 [Report crime](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-5)
@@ -589,9 +531,6 @@ The player can end the callout in termination status at any given time by holdin
 on their keyboard.
 
 ### Callout subsystems
-
-[Termination](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-1)
-
 [Summary](https://github.com/ZPhDevs/Lore-Callouts/wiki/Subsystems#description-3)
 
 ***
