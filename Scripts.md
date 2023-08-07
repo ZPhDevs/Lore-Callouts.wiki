@@ -5,6 +5,15 @@ The timer script displays a HUD-element on the bottom-right corner of the screen
 
 ***
 
+### ![lc#30](https://github.com/ZPhDevs/Lore-Callouts/assets/88987864/17929efc-93bc-42dd-b5ec-2712bfed15c1)
+
+### Description
+The cruiser inventory script is a selection wheel graphics interface accessed from the trunk of any police vehicle by holding down![instruct-tab](https://github.com/ZPhDevs/Lore-Callouts/assets/88987864/66ae0a6d-018a-42ae-8cf9-83b212acb490). It contains 2 stingers and 3 traffic cones.
+The equipment can be re-stocked if the player enters any police garage. Stingers and cones may be deployed anywhere by pressing ![instruct-leftmb](https://github.com/ZPhDevs/Lore-Callouts/assets/88987864/b1b1777c-5176-4756-b14d-4b3b236d9775). Stingers must be detonated by pressing ![instruct-detonate](https://github.com/ZPhDevs/Lore-Callouts/assets/88987864/2107373e-5860-4dc0-8d28-add87b64a7de) right before the intended target drives past.
+
+
+***
+
 ### ![lc#6](https://user-images.githubusercontent.com/88987864/211151370-fb5e0b8d-7315-4559-96e8-e8c362bc1e00.png)
 
 ### Description
